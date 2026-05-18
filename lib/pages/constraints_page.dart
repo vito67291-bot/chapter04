@@ -7,34 +7,34 @@ class ConstraintsPage extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListView(
       padding: const EdgeInsets.all(16),
-      children: const [
-        Text(
+      children: [
+        const Text(
           '4.2 布局原理与约束（Constraints）',
           style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
         ),
-        SizedBox(height: 16),
-        Text(
+        const SizedBox(height: 16),
+        const Text(
           'Flutter中的布局是一个从上到下传递约束，从下到上传递尺寸的过程。',
           style: TextStyle(fontSize: 16),
         ),
-        SizedBox(height: 16),
+        const SizedBox(height: 16),
         Card(
           child: Padding(
-            padding: EdgeInsets.all(16),
+            padding: const EdgeInsets.all(16),
             child: Column(
               children: [
-                Text(
+                const Text(
                   'Constraints 的四个属性',
                   style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
                 ),
-                SizedBox(height: 12),
+                const SizedBox(height: 12),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceAround,
                   children: [
                     Column(
-                      children: const [
-                        Text('minWidth'),
-                        SizedBox(height: 8),
+                      children: [
+                        const Text('minWidth'),
+                        const SizedBox(height: 8),
                         Container(
                           width: 80,
                           height: 80,
@@ -44,9 +44,9 @@ class ConstraintsPage extends StatelessWidget {
                       ],
                     ),
                     Column(
-                      children: const [
-                        Text('maxWidth'),
-                        SizedBox(height: 8),
+                      children: [
+                        const Text('maxWidth'),
+                        const SizedBox(height: 8),
                         Container(
                           width: 80,
                           height: 80,
@@ -56,9 +56,9 @@ class ConstraintsPage extends StatelessWidget {
                       ],
                     ),
                     Column(
-                      children: const [
-                        Text('minHeight'),
-                        SizedBox(height: 8),
+                      children: [
+                        const Text('minHeight'),
+                        const SizedBox(height: 8),
                         Container(
                           width: 80,
                           height: 80,
@@ -68,9 +68,9 @@ class ConstraintsPage extends StatelessWidget {
                       ],
                     ),
                     Column(
-                      children: const [
-                        Text('maxHeight'),
-                        SizedBox(height: 8),
+                      children: [
+                        const Text('maxHeight'),
+                        const SizedBox(height: 8),
                         Container(
                           width: 80,
                           height: 80,
@@ -85,13 +85,13 @@ class ConstraintsPage extends StatelessWidget {
             ),
           ),
         ),
-        SizedBox(height: 20),
-        Text(
+        const SizedBox(height: 20),
+        const Text(
           '常见的约束类型：',
           style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
         ),
-        SizedBox(height: 8),
-        Text(
+        const SizedBox(height: 8),
+        const Text(
           '1. BoxConstraints.tight(Size size) - 严格约束，必须是指定大小\n2. BoxConstraints.expand() - 尽可能大\n3. BoxConstraints.loose(Size size) - 最大不超过指定大小\n4. BoxConstraints.tightFor(width, height) - 指定宽高',
           style: TextStyle(fontSize: 14),
         ),

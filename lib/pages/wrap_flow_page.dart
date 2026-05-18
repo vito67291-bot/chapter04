@@ -47,7 +47,7 @@ class WrapFlowPage extends StatelessWidget {
                 const SizedBox(height: 16),
                 const Text('Wrap 垂直布局'),
                 const SizedBox(height: 8),
-                Container(
+                SizedBox(
                   height: 150,
                   child: Wrap(
                     direction: Axis.vertical,

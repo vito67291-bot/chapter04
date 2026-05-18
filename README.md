@@ -58,7 +58,7 @@ flutter run -d windows
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-| <!-- 在此处添加代码截图 --> | <!-- 在此处添加运行效果截图 --> |
+| ![代码截图](assets/images/chapter4_1_code.png) | ![运行效果](assets/images/chapter4_1_result.png) |
 
 ### 包含示例
 
@@ -98,7 +98,7 @@ Stack(children: [...]);
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-| <!-- 在此处添加代码截图 --> | <!-- 在此处添加运行效果截图 --> |
+| ![代码截图](assets/images/chapter4_2_code.png) | ![运行效果](assets/images/chapter4_2_result.png) |
 
 ### 包含示例
 
@@ -140,7 +140,7 @@ const BoxConstraints(
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-| <!-- 在此处添加代码截图 --> | <!-- 在此处添加运行效果截图 --> |
+| ![代码截图](assets/images/chapter4_3_code.png) | ![运行效果](assets/images/chapter4_3_result.png) |
 
 ### 包含示例
 
@@ -189,7 +189,7 @@ Column(
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-| <!-- 在此处添加代码截图 --> | <!-- 在此处添加运行效果截图 --> |
+| ![代码截图](assets/images/chapter4_4_code.png) | ![运行效果](assets/images/chapter4_4_result.png) |
 
 ### 包含示例
 
@@ -242,7 +242,7 @@ Row(
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-| <!-- 在此处添加代码截图 --> | <!-- 在此处添加运行效果截图 --> |
+| ![代码截图](assets/images/chapter4_5_code.png) | ![运行效果](assets/images/chapter4_5_result.png) |
 
 ### 包含示例
 
@@ -294,7 +294,7 @@ Wrap(
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-| <!-- 在此处添加代码截图 --> | <!-- 在此处添加运行效果截图 --> |
+| ![代码截图](assets/images/chapter4_6_code.png) | ![运行效果1](assets/images/chapter4_6_result1.png) ![运行效果2](assets/images/chapter4_6_result2.png) |
 
 ### 包含示例
 
@@ -352,7 +352,7 @@ Stack(
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-| <!-- 在此处添加代码截图 --> | <!-- 在此处添加运行效果截图 --> |
+| ![代码截图](assets/images/chapter4_7_code.png) | ![运行效果](assets/images/chapter4_7_result.png) |
 
 ### 包含示例
 
@@ -404,7 +404,7 @@ Align(
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-| <!-- 在此处添加代码截图 --> | <!-- 在此处添加运行效果截图 --> |
+| ![代码截图](assets/images/chapter4_8_code.png) | ![运行效果](assets/images/chapter4_8_result.png) |
 
 ### 包含示例
 

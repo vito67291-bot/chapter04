@@ -98,7 +98,7 @@ class _MainPageState extends State<MainPage> {
                 label: Text('约束'),
               ),
               NavigationRailDestination(
-                icon: Icon(Icons.format_align_horizontal),
+                icon: Icon(Icons.format_align_left),
                 label: Text('线性'),
               ),
               NavigationRailDestination(
